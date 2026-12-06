@@ -1,9 +1,9 @@
 module uart_tx (
-    input        clk,
-    input        reset,
-    input        start,
-    input        baud_tick,
-    input  [7:0] data_in,
+    input        clk,   //tb
+    input        reset, //tb
+    input        start, //tb
+    input        baud_tick, //baud_gen
+    input  [7:0] data_in, //tb
     output reg   tx,
     output reg   done
 );
